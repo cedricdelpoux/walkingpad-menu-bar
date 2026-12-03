@@ -1,3 +1,4 @@
 out/
 release/
 package-lock.json
+.claude
